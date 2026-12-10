@@ -83,7 +83,10 @@ La **consiliencia** es la premisa de que una explicación gana fuerza cuando enc
 
 La bibliografía, las guías, las rutas de lecturas, las simulaciones y los tutores vía IA están abiertos a todo el que quiera aprender por su cuenta. Las plazas presenciales son limitadas, los criterios de acceso se explican en las [preguntas frecuentes](faq.qmd).
 
-[<i class="bi bi-github"></i> La Nueva Somosaguas en GitHub](https://github.com/nuevasomosaguas){.btn .descarga}
+[<i class="bi bi-github"></i> GitHub](https://github.com/nuevasomosaguas){.btn .descarga}
+[<i class="bi bi-twitter-x"></i> @nuevasomosaguas](https://x.com/nuevasomosaguas){.btn .descarga}
+
+Contacto: `nuevasomosaguas AT proton DOT me`.
 
 ¿Cómo citar la Nueva Somosaguas?:
 
