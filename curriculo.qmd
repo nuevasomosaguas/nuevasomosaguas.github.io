@@ -125,6 +125,7 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 #### 3.2. Modelos basados en agentes y sistemas complejos {#asignatura-3-2}
 * **Contenidos:** autómatas celulares, segregación espacial de Schelling, contagio y polarización, modelos de ecuaciones frente a modelos de agentes, modelos generativos *Agent_Zero* y calibración de dinámicas emergentes.
 * **Textos matriz:** Joshua M. Epstein — *Generative Social Science*; Paul E. Smaldino — *Modeling Social Behavior*; Steven F. Railsback & Volker Grimm — *Agent-Based and Individual-Based Modeling*. Los dos últimos enseñan con NetLogo, y sus modelos se reimplementan en Agents.jl.
+* **Lectura preliminar:** Scott E. Page — *The Model Thinker*, como catálogo transversal de familias de modelos (umbrales, redes, difusión, cadenas de Markov, funciones de Lyapunov, aprendizaje y paisajes escabrosos) antes de pasar a la implementación de agentes.
 * **Lectura:** Joshua M. Epstein — *Agent_Zero: Toward Neurocognitive Foundations for Generative Social Science*.
 
 #### 3.3. Inferencia bayesiana y computación MCMC {#asignatura-3-3}
@@ -167,6 +168,7 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 #### 4.5. Tesis de grado {#asignatura-4-5}
 * **Contenidos:** desarrollo de un modelo analítico original o replicación crítica de un resultado de la literatura empírica.
 * **Lecturas:** John P. A. Ioannidis — «Why Most Published Research Findings Are False»; Joseph P. Simmons, Leif D. Nelson & Uri Simonsohn — «False-Positive Psychology»; Open Science Collaboration — «Estimating the Reproducibility of Psychological Science».
+* **Síntesis:** Scott E. Page — *The Model Thinker* (caps. 1 a 3 y 29), para elegir y combinar varios modelos sobre el problema de la tesis sin quedarse atado a uno solo.
 * **Escritura:** Howard S. Becker — *Writing for Social Scientists*, del área secundaria de la biblioteca, para empezar y terminar la memoria.
 * **Requisitos:** código fuente en repositorio público, datos abiertos y memoria en Typst o Quarto con compilación determinista desde la terminal.
 
