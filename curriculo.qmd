@@ -22,7 +22,7 @@ El plan de estudios de la **Nueva Somosaguas** es un itinerario técnico cerrado
 
 * **Julia:** 1.1, 1.2, 1.4, 1.5, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 4.1 y 4.3.
 * **R:** 1.3, 2.1, 2.4, 2.5, 4.2 y 4.4.
-* **A elegir:** la 3.3, con Turing.jl o con Stan, y la tesis.
+* **A elegir:** la 3.3 (en R con Stan, como viene en el manual, o en Julia con Turing.jl) y la tesis.
 
 Los [problemas interactivos](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/) son abiertos y van aparte. Están en R porque se ejecutan en el navegador con webR, sin instalar nada, y así cualquiera puede resolverlos desde cualquier ordenador; Julia todavía no corre en el navegador con la misma facilidad.
 
@@ -49,7 +49,7 @@ Cada asignatura se apoya en un cuaderno computacional reproducible y en pocos te
 
 Cinco asignaturas por curso, tesis incluida.
 
-El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálculo, álgebra matricial y programación en Julia sobre la terminal. Quien llega del Bachillerato de Ciencias Sociales, con Matemáticas Aplicadas a las Ciencias Sociales II, empieza por su [prueba de nivel](https://nuevasomosaguas.github.io/bootcamp/diagnostico/), que dice qué repasar; quien llega del de Humanidades sin matemáticas, por el [puente](https://nuevasomosaguas.github.io/bootcamp/puente/), que termina en la misma prueba.
+El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entrada en cálculo, álgebra matricial, probabilidad, tablas de vida y programación en Julia sobre la terminal; las asignaturas del curso retoman esos fundamentos con aparato completo y demostración. Quien llega del Bachillerato de Ciencias Sociales, con Matemáticas Aplicadas a las Ciencias Sociales II, empieza por su [prueba de nivel](https://nuevasomosaguas.github.io/bootcamp/diagnostico/), que dice qué repasar; quien llega del de Humanidades sin matemáticas, por el [puente](https://nuevasomosaguas.github.io/bootcamp/puente/), que termina en la misma prueba.
 
 | Curso | Eje | Enfoque central |
 |:---|:---|:---|
@@ -83,7 +83,8 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 
 #### 1.5. Computación científica y estructuras de datos {#asignatura-1-5}
 * **Contenidos:** complejidad temporal y espacial ($O(n)$), estructuras de datos, algoritmos de búsqueda y ordenación, y programación científica en Julia.
-* **Textos matriz:** Ben Lauwens & Allen B. Downey — *Think Julia*; Brian W. Kernighan & Rob Pike — *The Practice of Programming*.
+* **Textos matriz:** Bogumił Kamiński — *Julia for Data Analysis*; Brian W. Kernighan & Rob Pike — *The Practice of Programming*.
+* **Lectura preliminar:** Ben Lauwens & Allen B. Downey — *Think Julia*, para quien necesite afianzar la programación en Julia antes del curso.
 
 ---
 
@@ -93,17 +94,18 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 * **Contenidos:** modelos infinitesimales, heredabilidad en sentido estricto ($h^2$), descomposición de varianza fenotípica, puntuaciones poligénicas y sesgos por correlación e interacción gen-ambiente ($G \times E$); diseños entre hermanos para separar los efectos genéticos directos de la crianza y la estratificación.
 * **Textos matriz:** D. S. Falconer & Trudy F. C. Mackay — *Introduction to Quantitative Genetics*; Melinda C. Mills, Nicola Barban & Felix C. Tropf — *An Introduction to Statistical Genetic Data Analysis*.
 * **Lectura preliminar:** Robert Plomin — *Blueprint*.
+* **Lectura:** Laurence J. Howe et al. — «Within-Sibship Genome-Wide Association Analyses Decrease Bias in Estimates of Direct Genetic Effects», para los diseños entre hermanos.
 
 #### 2.2. Sociología analítica y mecanismos generativos {#asignatura-2-2}
 * **Contenidos:** individualismo metodológico estructural, esquema de Deseos, Creencias y Oportunidades (DBO), racionalidad acotada y transiciones micro-macro con la barca de Coleman; la estratificación y la movilidad de clase como banco de pruebas del DBO (Breen y Goldthorpe).
 * **Textos matriz:** James S. Coleman — *Foundations of Social Theory*; Peter Hedström — *Dissecting the Social*.
 * **Lectura preliminar:** Jon Elster — *Explaining Social Behavior*.
-* **Lectura:** Richard Swedberg — *The Art of Social Theory*, para la fase de descubrimiento: pasar de la observación empírica a una conjetura sobre el mecanismo antes de formalizarla.
+* **Lecturas:** Richard Swedberg — *The Art of Social Theory*, para la fase de descubrimiento (pasar de la observación empírica a una conjetura sobre el mecanismo antes de formalizarla); Richard Breen & John H. Goldthorpe — «Explaining Educational Differentials: Towards a Formal Rational Action Theory», el banco de pruebas formal del DBO en estratificación educativa.
 
 #### 2.3. Teoría de juegos y comportamiento estratégico {#asignatura-2-3}
 * **Contenidos:** juegos estáticos y dinámicos con información completa e incompleta, equilibrios de Nash, juegos repetidos, equilibrios evolutivamente estables y dinámica de réplica; halcón-paloma, regla de Hamilton, reciprocidad directa e indirecta, señales costosas y selección entre grupos con la ecuación de Price.
-* **Textos matriz:** Robert Gibbons — *Game Theory for Applied Economists*; Ken Binmore — *Playing for Real*; Richard McElreath & Robert Boyd — *Mathematical Models of Social Evolution*.
-* **Lectura preliminar:** Ken Binmore — *Game Theory: A Very Short Introduction*.
+* **Textos matriz:** Robert Gibbons — *Game Theory for Applied Economists*, para el núcleo formal; Ken Binmore — *Playing for Real*, para negociación, fundamentos de la racionalidad y juegos evolutivos; Richard McElreath & Robert Boyd — *Mathematical Models of Social Evolution*.
+* **Lectura preliminar:** Ken Binmore — *Game Theory: A Very Short Introduction*, del área secundaria de la biblioteca.
 
 #### 2.4. Inferencia causal y diseño de investigación {#asignatura-2-4}
 * **Contenidos:** regresión lineal, logística y de conteos como comparación entre grupos y como predicción, con la simulación para expresar su incertidumbre; modelo de resultados potenciales de Rubin, identificación no paramétrica con grafos acíclicos dirigidos, regresión discontinua, variables instrumentales y diferencias en diferencias.
@@ -113,6 +115,7 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 #### 2.5. Psicometría y modelización de variables latentes {#asignatura-2-5}
 * **Contenidos:** teoría clásica de los tests, análisis factorial exploratorio y confirmatorio, factor general ($g$), curvas características del ítem, matrices de covarianza de rasgos cognitivos y de personalidad, e invariancia de la medida entre grupos y cohortes.
 * **Texto matriz:** A. Alexander Beaujean — *Latent Variable Modeling Using R*.
+* **Lectura:** Denny Borsboom — *Measuring the Mind*, del área secundaria de la biblioteca, para los fundamentos conceptuales de la teoría clásica de los tests, las variables latentes y la validez de la medida.
 * **Práctica:** comparar el rendimiento académico entre cohortes de reformas educativas distintas, demostrando antes que las pruebas miden lo mismo en todas ellas: sin invariancia, un aparente declive puede ser un cambio de instrumento.
 
 ---
@@ -122,24 +125,27 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 #### 3.1. Teoría de redes sociales y difusión {#asignatura-3-1}
 * **Contenidos:** topología de grafos, medidas de centralidad, modelos de homofilia, umbrales de difusión de Granovetter, contagio complejo y juegos sobre redes.
 * **Textos matriz:** Damon Centola — *How Behavior Spreads*; Matthew O. Jackson — *Social and Economic Networks*.
+* **Lecturas:** Mark S. Granovetter — «The Strength of Weak Ties» y «Threshold Models of Collective Behavior»; Duncan J. Watts & Steven H. Strogatz — «Collective Dynamics of "Small-World" Networks»; Damon Centola & Michael Macy — «Complex Contagions and the Weakness of Long Ties».
 
 #### 3.2. Modelos basados en agentes y sistemas complejos {#asignatura-3-2}
 * **Contenidos:** autómatas celulares, segregación espacial de Schelling, contagio y polarización, modelos de ecuaciones frente a modelos de agentes, modelos generativos *Agent_Zero* y calibración de dinámicas emergentes.
-* **Textos matriz:** Joshua M. Epstein — *Generative Social Science*; Paul E. Smaldino — *Modeling Social Behavior*; Steven F. Railsback & Volker Grimm — *Agent-Based and Individual-Based Modeling*. Los dos últimos enseñan con NetLogo, y sus modelos se reimplementan en Agents.jl.
+* **Textos matriz:** Joshua M. Epstein — *Generative Social Science*; Paul E. Smaldino — *Modeling Social Behavior*, para ecuaciones y agentes en paralelo; Steven F. Railsback & Volker Grimm — *Agent-Based and Individual-Based Modeling*, para protocolo de diseño ODD, calibración y análisis de sensibilidad. Los dos últimos usan NetLogo y sus modelos se reimplementan en Agents.jl.
 * **Lectura preliminar:** Scott E. Page — *The Model Thinker*, como catálogo transversal de familias de modelos (umbrales, redes, difusión, cadenas de Markov, funciones de Lyapunov, aprendizaje y paisajes escabrosos) antes de pasar a la implementación de agentes.
-* **Lectura:** Joshua M. Epstein — *Agent_Zero: Toward Neurocognitive Foundations for Generative Social Science*.
+* **Lecturas:** Joshua M. Epstein — *Agent_Zero: Toward Neurocognitive Foundations for Generative Social Science*; Gianluca Manzo — *Agent-Based Models and Causal Inference*, para el paso de vuelta entre validación generativa e identificación causal.
 
 #### 3.3. Inferencia bayesiana y computación MCMC {#asignatura-3-3}
 * **Contenidos:** teorema de Bayes sobre distribuciones continuas, *priors* débilmente informativos y regularizadores, modelos jerárquicos y multinivel, y muestreo de la posterior: de Metropolis y Gibbs al Monte Carlo hamiltoniano.
-* **Texto matriz:** Richard McElreath — *Statistical Rethinking*, implementado con Turing.jl o Stan.
+* **Texto matriz:** Richard McElreath — *Statistical Rethinking*, en R con Stan como viene en el manual, o portado a Turing.jl.
 
 #### 3.4. Teoría de la elección pública e instituciones {#asignatura-3-4}
 * **Contenidos:** agregación de preferencias, teorema de imposibilidad de Arrow, modelos del votante mediano, búsqueda de rentas, fallos del Estado y gobierno de los recursos comunes.
 * **Textos matriz:** James M. Buchanan & Gordon Tullock — *The Calculus of Consent*; Dennis C. Mueller — *Public Choice III*; Elinor Ostrom — *Governing the Commons*.
+* **Lectura:** Mancur Olson — *The Logic of Collective Action*, el dilema del polizón y de la acción colectiva al que responde Ostrom.
 
 #### 3.5. Transición demográfica y macroeconomía malthusiana {#asignatura-3-5}
 * **Contenidos:** límites malthusianos, trampas de subsistencia, transición demográfica, la Gran Divergencia y modelos unificados de crecimiento.
 * **Textos matriz:** Oded Galor — *Unified Growth Theory*; Gregory Clark — *A Farewell to Alms*.
+* **Lectura:** Vaclav Smil — *Energy and Civilization*, para las restricciones energéticas detrás de la salida del régimen malthusiano.
 
 ---
 
@@ -163,7 +169,7 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 
 #### 4.4. Texto como dato y procesamiento del lenguaje {#asignatura-4-4}
 * **Contenidos:** tokenización y modelos de lenguaje probabilísticos, *embeddings* y arquitectura *Transformer*, modelos estructurales de temas y el texto como tratamiento, resultado o confusor en un diseño causal.
-* **Textos matriz:** Justin Grimmer, Margaret E. Roberts & Brandon M. Stewart — *Text as Data*; Daniel Jurafsky & James H. Martin — *Speech and Language Processing*.
+* **Textos matriz:** Justin Grimmer, Margaret E. Roberts & Brandon M. Stewart — *Text as Data*, eje del cuaderno en R; Daniel Jurafsky & James H. Martin — *Speech and Language Processing*, de consulta para entender por dentro los modelos probabilísticos, los *embeddings* y la arquitectura *Transformer* sin reimplementarlos en R.
 * **Práctica:** medición validada frente a codificación humana sobre un archivo legislativo o notarial completo.
 
 #### 4.5. Tesis de grado {#asignatura-4-5}
