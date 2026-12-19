@@ -98,6 +98,7 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): cálcul
 * **Contenidos:** individualismo metodológico estructural, esquema de Deseos, Creencias y Oportunidades (DBO), racionalidad acotada y transiciones micro-macro con la barca de Coleman; la estratificación y la movilidad de clase como banco de pruebas del DBO (Breen y Goldthorpe).
 * **Textos matriz:** James S. Coleman — *Foundations of Social Theory*; Peter Hedström — *Dissecting the Social*.
 * **Lectura preliminar:** Jon Elster — *Explaining Social Behavior*.
+* **Lectura:** Richard Swedberg — *The Art of Social Theory*, para la fase de descubrimiento: pasar de la observación empírica a una conjetura sobre el mecanismo antes de formalizarla.
 
 #### 2.3. Teoría de juegos y comportamiento estratégico {#asignatura-2-3}
 * **Contenidos:** juegos estáticos y dinámicos con información completa e incompleta, equilibrios de Nash, juegos repetidos, equilibrios evolutivamente estables y dinámica de réplica; halcón-paloma, regla de Hamilton, reciprocidad directa e indirecta, señales costosas y selección entre grupos con la ecuación de Price.
