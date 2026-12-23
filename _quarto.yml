@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "*.qmd"
+    - "biblioteca-secundaria/*.qmd"
+  resources:
+    - googlecdc334130cfdb59f.html
   # The secondary area's catalogue is generated from biblioteca.bib before every render.
   pre-render: biblioteca-secundaria/obras.R
   preview:
