@@ -1,7 +1,8 @@
 ---
 title: "Bootcamp propedéutico de nivelación"
+pagetitle: "Bootcamp de Julia, matemáticas y demografía"
 subtitle: "Nivelación formal y computacional en doce semanas, con Julia y la terminal como único entorno"
-description: "Doce semanas de nivelación en cálculo, álgebra matricial y programación científica antes del grado, con Julia y la terminal como único entorno."
+description: "Doce semanas de nivelación gratuita en cálculo, álgebra lineal, probabilidad, tablas de vida y programación científica en Julia desde la terminal."
 format:
   html:
     toc: true

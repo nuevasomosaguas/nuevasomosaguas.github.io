@@ -1,11 +1,110 @@
 ---
 title: "Preguntas frecuentes"
+pagetitle: "Preguntas frecuentes: método y acceso"
 subtitle: "Método, acceso, biblioteca y salidas del programa"
-description: "Respuestas sobre el método, la consiliencia, los modelos, el acceso, la biblioteca y las salidas profesionales de la Nueva Somosaguas."
+description: "Respuestas sobre el método analítico, la consiliencia, los modelos formales, el acceso abierto, la biblioteca, Julia, R y las salidas profesionales."
 format:
   html:
     toc: true
     toc-depth: 3
+    include-in-header:
+      - text: |
+          <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Por qué refundar la sociología sobre bases matemáticas y biológicas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Es volver al estándar científico que comparten las demás disciplinas empíricas: la sociedad es un agregado de organismos biológicos sujetos a límites ecológicos, institucionales y materiales, y esas interacciones se modelan con código reproducible."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Constituye este enfoque una forma de reduccionismo biológico?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. La biología es uno de los cuatro pilares y entra como interacción con el entorno social, siguiendo la coevolución gen-cultura y la genética cuantitativa, junto a sus críticas metodológicas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué significa «consiliencia»?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Una explicación gana credibilidad cuando encaja a la vez con lo que saben varias disciplinas. En la Nueva Somosaguas la consiliencia es horizontal: las disciplinas convergen en mecanismos compartidos sin que ninguna absorba a las demás."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué es un modelo, y qué se le puede pedir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Un modelo formal obliga a declarar en ecuaciones y código cada supuesto que las palabras esconden. El programa prioriza modelos que capturen el mecanismo generativo real y los contrasta con el instrumentalismo, la fábula y la analogía."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Tiene la Nueva Somosaguas una orientación ideológica o partidista?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ninguna. Mantiene neutralidad axiológica estricta: el único criterio de validez descansa en la consistencia deductiva del modelo, la identificación causal y la reproducibilidad ante el dato."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Queda descartada la investigación cualitativa?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. La observación cualitativa rigurosa, el archivo y la etnografía son esenciales para descubrir mecanismos plausibles y formular conjeturas que después se formalizan y contrastan con datos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Si no resido en Madrid o trabajo a jornada completa, ¿puedo seguir el programa?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Toda la bibliografía, la guía autodidacta en cuatro hitos (2.700 horas netas), las rutas de lectura, los problemas interactivos en el navegador, el manual de bolsillo y el entorno de trabajo están publicados en acceso abierto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo entra una obra en la biblioteca?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El núcleo reúne 150 obras con ficha técnica y el área secundaria agrupa obras revisadas que cuelgan de una del núcleo con un papel explícito. Ninguna tesis entra sola: entra con las obras que la discuten con más fuerza."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es el papel de la inteligencia artificial en la docencia?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Se utiliza como exoesqueleto cognitivo y tutor socrático permanente para depurar código y someter argumentos a escrutinio, nunca para delegar la identificación causal ni sustituir la defensa oral en la pizarra."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Por qué Julia y R, y no Python?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Julia resuelve el problema de los dos lenguajes en simulación, cálculo matricial y ecuaciones diferenciales. R cubre la estadística aplicada, la econometría tabular, la bioestadística, la psicometría y los laboratorios en el navegador con webR."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuáles son las salidas profesionales de un egresado?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ciencia de datos, consultoría cuantitativa, análisis demográfico y actuarial, evaluación de políticas públicas, planificación logística territorial, modelización de riesgos y programas de doctorado cuantitativo."
+                }
+              }
+            ]
+          }
+          </script>
 ---
 
 ::: {.lead}

@@ -1,7 +1,8 @@
 ---
 title: "Laboratorios computacionales"
+pagetitle: "Laboratorios computacionales en Julia y SQL"
 subtitle: "Cuadernos de experimentación: el algoritmo frente al hecho social"
-description: "Cinco laboratorios en Julia y SQL, con sus resultados: sesgo de colisionador, actualización bayesiana, segregación de Schelling, tablas de mortalidad y bootstrap."
+description: "Cinco laboratorios reproducibles en Julia y SQL: sesgo de colisionador, actualización bayesiana, segregación de Schelling, tablas de mortalidad y bootstrap."
 format:
   html:
     toc: true

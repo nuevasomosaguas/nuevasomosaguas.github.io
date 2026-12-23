@@ -1,12 +1,48 @@
 ---
 title: "Nueva Somosaguas"
+pagetitle: "Ciencias sociales analíticas y cuantitativas"
 subtitle: "Una facultad abierta de ciencias sociales analíticas y cuantitativas"
-description: "Una facultad abierta que enseña a explicar cómo ocurre lo social: formular cada mecanismo con precisión, contrastarlo con datos y reconstruirlo con código."
+description: "Facultad abierta y gratuita de ciencias sociales analíticas y cuantitativas: sociología analítica, inferencia causal, demografía, genética, Julia y R."
 # Telegram shows no preview when og:title merely repeats og:site_name.
 open-graph:
   title: "Nueva Somosaguas – Una facultad abierta de ciencias sociales analíticas y cuantitativas"
 twitter-card:
   title: "Nueva Somosaguas – Una facultad abierta de ciencias sociales analíticas y cuantitativas"
+format:
+  html:
+    include-in-header:
+      - text: |
+          <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "EducationalOrganization",
+                "@id": "https://nuevasomosaguas.github.io/#organization",
+                "name": "Nueva Somosaguas",
+                "url": "https://nuevasomosaguas.github.io/",
+                "logo": "https://nuevasomosaguas.github.io/images/logo/vista-previa.png",
+                "description": "Facultad abierta y gratuita de ciencias sociales analíticas y cuantitativas: sociología analítica, inferencia causal, demografía formal, genética cuantitativa, evolución cultural y simulación en Julia y R.",
+                "sameAs": [
+                  "https://github.com/nuevasomosaguas",
+                  "https://github.com/orgs/nuevasomosaguas/discussions",
+                  "https://x.com/nuevasomosaguas",
+                  "https://nuevasomosaguas.substack.com"
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://nuevasomosaguas.github.io/#website",
+                "name": "Nueva Somosaguas",
+                "url": "https://nuevasomosaguas.github.io/",
+                "inLanguage": "es",
+                "publisher": {
+                  "@id": "https://nuevasomosaguas.github.io/#organization"
+                }
+              }
+            ]
+          }
+          </script>
 ---
 
 ```{r}

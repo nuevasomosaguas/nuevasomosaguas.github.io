@@ -1,7 +1,8 @@
 ---
 title: "Quiénes somos"
+pagetitle: "Quiénes somos: facultad abierta en código"
 subtitle: "Origen, naturaleza institucional y criterio de validez de la Nueva Somosaguas"
-description: "Qué es la Nueva Somosaguas y a quién se dirige: un bien público de código abierto que somete el estudio de la sociedad a los estándares de las ciencias empíricas."
+description: "Qué es la Nueva Somosaguas y a quién se dirige: bien público en abierto que devuelve la sociología a las matemáticas, la biología y el código reproducible."
 format:
   html:
     toc: true

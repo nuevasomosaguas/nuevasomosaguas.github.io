@@ -1,11 +1,32 @@
 ---
 title: "Currículo"
+pagetitle: "Currículo de ciencias sociales cuantitativas"
 subtitle: "Estructura de 4 años, 20 asignaturas y tesis de grado en ciencias sociales analíticas y cuantitativas"
-description: "Cuatro años, 20 asignaturas y tesis de grado: Julia para el cómputo y R para la estadística aplicada, pocos textos matriz con un cuaderno reproducible por materia, y el mecanismo separado de la identificación causal."
+description: "Plan de estudios en abierto de 4 años, 20 asignaturas y tesis: cálculo, demografía, genética cuantitativa, inferencia causal, evolución cultural, Julia y R."
 format:
   html:
     toc: true
     toc-depth: 3
+    include-in-header:
+      - text: |
+          <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "EducationalOccupationalProgram",
+            "name": "Grado abierto en ciencias sociales analíticas y cuantitativas",
+            "url": "https://nuevasomosaguas.github.io/curriculo.html",
+            "description": "Plan de estudios en abierto de cuatro años, veinte asignaturas y tesis de grado: cálculo, álgebra lineal, probabilidad, demografía formal, genética cuantitativa, teoría de juegos, inferencia causal, psicometría, redes, modelos de agentes, inferencia bayesiana, elección pública, evolución cultural, cliodinámica y texto como dato en Julia y R.",
+            "inLanguage": "es",
+            "timeToComplete": "P4Y",
+            "educationalProgramMode": "online",
+            "isAccessibleForFree": true,
+            "provider": {
+              "@type": "EducationalOrganization",
+              "name": "Nueva Somosaguas",
+              "url": "https://nuevasomosaguas.github.io/"
+            }
+          }
+          </script>
 ---
 
 ::: {.lead}

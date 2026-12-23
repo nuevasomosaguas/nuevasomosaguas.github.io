@@ -33,7 +33,8 @@ website:
   image: images/logo/vista-previa.png
   open-graph:
     locale: es_ES
-  twitter-card: true
+  twitter-card:
+    site: "@nuevasomosaguas"
   navbar:
     logo: images/logo/logo-barra.png
     logo-alt: "Sello de la Nueva Somosaguas"
@@ -74,6 +75,7 @@ website:
 
 format:
   html:
+    canonical-url: true
     theme:
       light: flatly
       dark: darkly
@@ -109,7 +111,7 @@ format:
         });
         </script>
     include-in-header:
-      text: |
-        <link rel="icon" href="/images/logo/favicon.ico" sizes="48x48">
-        <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
-        <script>window.MathJax = { options: { menuOptions: { settings: { enrich: false, speech: false, braille: false, assistiveMml: true } } } };</script>
+      - text: |
+          <link rel="icon" href="/images/logo/favicon.ico" sizes="48x48">
+          <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
+          <script>window.MathJax = { options: { menuOptions: { settings: { enrich: false, speech: false, braille: false, assistiveMml: true } } } };</script>

@@ -1,7 +1,8 @@
 ---
 title: "Biblioteca: rutas"
+pagetitle: "Rutas de lectura en ciencias sociales"
 subtitle: "Itinerarios que atraviesan varias ramas"
-description: "Rutas de lectura por la biblioteca de la Nueva Somosaguas, para saber de algo, para saber hacer algo y para saber qué vale lo que se sabe: obras del núcleo y del área secundaria recorridas en orden, y cerradas con sus laboratorios."
+description: "Veintiuna rutas de lectura en abierto por la biblioteca: demografía, causalidad, evolución cultural, genética de la conducta, redes, agentes y cliodinámica."
 engine: knitr
 format:
   html:

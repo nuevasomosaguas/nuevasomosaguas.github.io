@@ -1,7 +1,8 @@
 ---
 title: "Biblioteca"
+pagetitle: "Biblioteca de ciencias sociales cuantitativas"
 subtitle: "El corpus vivo de la Nueva Somosaguas — `r {source('refs.R'); n_obras}` obras ordenadas por función causal"
-description: "El corpus completo ordenado por función causal, de la genética cuantitativa a la inferencia causal y el cómputo, con ficha del mecanismo que aísla cada una. Descargable en BibTeX y CSL-JSON."
+description: "Canon vivo de 150 obras de sociología analítica, inferencia causal, demografía, genética y modelos de agentes con ficha técnica, BibTeX y CSL-JSON."
 engine: knitr
 format:
   html:

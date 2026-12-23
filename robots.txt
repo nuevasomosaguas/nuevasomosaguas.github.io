@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nuevasomosaguas.github.io/sitemap.xml
+Sitemap: https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/sitemap.xml
+Sitemap: https://nuevasomosaguas.github.io/bootcamp/sitemap.xml

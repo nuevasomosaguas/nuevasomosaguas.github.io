@@ -1,7 +1,8 @@
 ---
 title: "Manual de bolsillo"
+pagetitle: "Manual de bolsillo para el debate público"
 subtitle: "Doce herramientas analíticas para el debate cotidiano"
-description: "Doce preguntas en castellano llano para desarmar las falacias del debate público sin jerga ni pedantería, cada una con el andamiaje teórico que la sostiene, sus límites y un laboratorio para practicarla."
+description: "Doce herramientas estadísticas y causales en castellano llano para detectar falacias y malos argumentos en prensa y debate público, con laboratorios."
 format:
   html:
     toc: true

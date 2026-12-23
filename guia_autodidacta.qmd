@@ -1,7 +1,8 @@
 ---
 title: "Guía autodidacta"
+pagetitle: "Guía autodidacta de ciencias sociales y código"
 subtitle: "La carrera en solitario: cuatro hitos, presupuesto real de horas y un proyecto auditable en cada uno"
-description: "La carrera sin aula: cuatro hitos, unas 2.700 horas netas declaradas y un proyecto reproducible y auditable para cerrar cada uno."
+description: "Itinerario autodidacta gratuito en 4 hitos (2.700 horas): álgebra, probabilidad, demografía, inferencia causal, evolución cultural y cliodinámica en Julia y R."
 format:
   html:
     toc: true

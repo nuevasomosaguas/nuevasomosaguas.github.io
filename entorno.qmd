@@ -1,7 +1,8 @@
 ---
 title: "Entorno de trabajo"
+pagetitle: "Entorno reproducible con Julia, R y Typst"
 subtitle: "El «semestre perdido»: terminal, entornos reproducibles y un estándar gráfico común"
-description: "La infraestructura computacional de la facultad: la terminal de Unix, entornos congelados con Julia, tres puertas de entrada sin instalación y un estándar gráfico que iguala la figura al texto."
+description: "Infraestructura abierta para ciencias sociales: terminal de Unix, devcontainer congelado con Julia y R, distribución Linux en vivo y temas gráficos."
 format:
   html:
     toc: true

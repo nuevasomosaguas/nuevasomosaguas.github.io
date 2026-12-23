@@ -1,7 +1,8 @@
 ---
 title: "Política de inteligencia artificial"
+pagetitle: "Política de inteligencia artificial y tutores"
 subtitle: "Doctrina de soberanía intelectual y exoesqueleto cognitivo"
-description: "La inteligencia artificial como exoesqueleto cognitivo, no como sustituto: tutores socráticos, fuentes siempre citadas y ninguna delegación de la identificación causal."
+description: "La IA como exoesqueleto cognitivo y tutor socrático en ciencias sociales: citas verificadas, trazabilidad y defensa oral sin delegar la inferencia causal."
 format:
   html:
     toc: true

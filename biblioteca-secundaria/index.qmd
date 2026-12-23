@@ -1,7 +1,8 @@
 ---
 title: "Biblioteca: área secundaria"
+pagetitle: "Área secundaria de la biblioteca"
 subtitle: "Lo que amplía el núcleo sin entrar en él"
-description: "Profundizaciones, contrapesos, aplicaciones, fuentes originales, historia, divulgación e introducciones: obras revisadas que cuelgan de las del núcleo de la biblioteca."
+description: "Catálogo curado de profundizaciones, críticas, fuentes originales e introducciones que amplían el núcleo de 150 obras de la Nueva Somosaguas."
 listing:
   contents: obras.yml
   type: table
