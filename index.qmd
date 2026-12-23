@@ -81,9 +81,10 @@ La **consiliencia** es la premisa de que una explicación gana fuerza cuando enc
 
 ## Abierto a todos
 
-La bibliografía, las guías, las rutas de lecturas, las simulaciones y los tutores vía IA están abiertos a todo el que quiera aprender por su cuenta. Las plazas presenciales son limitadas, los criterios de acceso se explican en las [preguntas frecuentes](faq.qmd).
+La bibliografía, las guías, las rutas de lecturas, las simulaciones y los tutores vía IA están abiertos a todo el que quiera aprender por su cuenta. Las dudas técnicas, las erratas y las propuestas de biblioteca tienen su sitio en las [discusiones de GitHub](https://github.com/orgs/nuevasomosaguas/discussions). Las plazas presenciales son limitadas, los criterios de acceso se explican en las [preguntas frecuentes](faq.qmd).
 
 [<i class="bi bi-github"></i> GitHub](https://github.com/nuevasomosaguas){.btn .descarga}
+[<i class="bi bi-chat-dots"></i> Discusiones](https://github.com/orgs/nuevasomosaguas/discussions){.btn .descarga}
 [<i class="bi bi-twitter-x"></i> \@nuevasomosaguas](https://x.com/nuevasomosaguas){.btn .descarga}
 [<i class="bi bi-substack"></i> Substack](https://nuevasomosaguas.substack.com){.btn .descarga}
 
