@@ -71,7 +71,7 @@ La **consiliencia** es la premisa de que una explicación gana fuerza cuando enc
 
 **Un programa exigente, con varias vías.** El grado completo no es para todos: pide años de trabajo, una base matemática que se construye con esfuerzo y mucha disciplina. Pero no hace falta cursarlo íntegro para aprovecharlo. Una ruta de lectura te da en pocas semanas una visión seria de un tema como la demografía, un laboratorio te enseña en una tarde cómo funciona un mecanismo y el manual de bolsillo te sirve mañana mismo para detectar un mal argumento. Elige lo que se ajuste a tu tiempo y tus ganas.
 
-**Si quieres cursar el grado:** el [Currículo](curriculo.qmd), cuatro años y veinte asignaturas con Julia como entorno principal, y el [Bootcamp de verano](bootcamp.qmd), doce semanas de nivelación previa.
+**Si quieres cursar el grado:** el [Currículo](curriculo.qmd), cuatro años, veinte asignaturas y la tesis de grado, con Julia como entorno principal, y el [Bootcamp de verano](bootcamp.qmd), doce semanas de nivelación previa.
 
 **Si estudias por tu cuenta:** la [Guía autodidacta](guia_autodidacta.qmd), con cuatro hitos y su presupuesto de horas, los [Laboratorios](laboratorios.qmd) y los [problemas interactivos](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/), que se ejecutan en el navegador sin instalar nada, y el [Entorno de trabajo](entorno.qmd).
 

@@ -1,7 +1,7 @@
 ---
 title: "Guía autodidacta"
 subtitle: "La carrera en solitario: cuatro hitos, presupuesto real de horas y un proyecto auditable en cada uno"
-description: "La carrera sin aula: cuatro hitos, unas 2.600 horas netas declaradas y un proyecto reproducible y auditable para cerrar cada uno."
+description: "La carrera sin aula: cuatro hitos, unas 2.700 horas netas declaradas y un proyecto reproducible y auditable para cerrar cada uno."
 format:
   html:
     toc: true
@@ -9,7 +9,7 @@ format:
 ---
 
 ::: {.callout-note appearance="simple"}
-Esta guía no es una lista de lecturas. Una lista de lecturas no distingue entre haber leído un manual y saber usarlo, y esa confusión es el modo habitual de fracasar estudiando solo. Lo que sigue es un itinerario con **presupuesto de horas declarado** y un **proyecto de verificación al final de cada hito**: se avanza por haber superado una auditoría reproducible, no por haber terminado un libro. Es, además, un atajo deliberado: cubre catorce de las veinte asignaturas del [currículo](curriculo.qmd), y al final del itinerario dice qué deja fuera y cuándo retomarlo.
+Esta guía no es una lista de lecturas. Una lista de lecturas no distingue entre haber leído un manual y saber usarlo, y esa confusión es el modo habitual de fracasar estudiando solo. Lo que sigue es un itinerario con **presupuesto de horas declarado** y un **proyecto de verificación al final de cada hito**: se avanza por haber superado una auditoría reproducible, no por haber terminado un libro. Es, además, un atajo deliberado: cubre catorce de las veinte asignaturas del [currículo](curriculo.qmd) y la tesis, y al final del itinerario dice qué deja fuera y cuándo retomarlo.
 :::
 
 ---
@@ -24,7 +24,7 @@ Estudiar este plan sin pisar un aula exige más disciplina que cursarlo, no meno
 
 ### El presupuesto real de horas
 
-Conviene decirlo sin adornos, porque es donde se rompen la mayoría de los intentos. El itinerario completo suma unas **2.600 horas netas de concentración profunda**. A un ritmo sostenible de 15 a 20 horas semanales (el máximo realista para quien además trabaja ocho horas al día), eso suma entre 130 y 175 semanas de estudio efectivo: **entre dos años y medio y tres años y medio**, según el ritmo y las semanas de descanso de cada año.
+Conviene decirlo sin adornos, porque es donde se rompen la mayoría de los intentos. El itinerario completo suma unas **2.700 horas netas de concentración profunda**. A un ritmo sostenible de 15 a 20 horas semanales (el máximo realista para quien además trabaja ocho horas al día), eso suma entre 135 y 180 semanas de estudio efectivo: **entre dos años y medio y tres años y medio**, según el ritmo y las semanas de descanso de cada año.
 
 Presentar estas fases como etapas ligeras que se despachan en unos meses induce justo la lectura superficial que la guía pretende combatir: hojear el manual, subrayar dos teoremas, creerlos asimilados y pasar al siguiente volumen.
 
@@ -32,7 +32,7 @@ Presentar estas fases como etapas ligeras que se despachan en unos meses induce 
 
 ## 2. Infraestructura mental: oficio e higiene cognitiva
 
-Esas 2.600 horas piden sostener durante años sesiones largas de estudio concentrado, no solo acumular lecturas técnicas. En un entorno lleno de distracciones y recompensas rápidas, el trabajo analítico serio es ante todo un oficio de la atención y se entrena con el mismo rigor que el álgebra.
+Esas 2.700 horas piden sostener durante años sesiones largas de estudio concentrado, no solo acumular lecturas técnicas. En un entorno lleno de distracciones y recompensas rápidas, el trabajo analítico serio es ante todo un oficio de la atención y se entrena con el mismo rigor que el álgebra.
 
 ### La logística de la concentración
 
@@ -59,7 +59,7 @@ Esas 2.600 horas piden sostener durante años sesiones largas de estudio concent
 flowchart TB
     H1["Hito I · ~800 h<br/>El andamiaje formal<br/>Álgebra · Probabilidad · Demografía"]
     H2["Hito II · ~700 h<br/>Inferencia, biología e identificación causal<br/>Inferencia y regresión · Genética · DAGs · Etología"]
-    H3["Hito III · ~600 h<br/>Mecanismos micro, estrategia y agentes<br/>DBO · Juegos · Redes · Agentes"]
+    H3["Hito III · ~700 h<br/>Mecanismos micro, cultura y agentes<br/>DBO · Juegos · Redes · Agentes · Cultura"]
     H4["Hito IV · ~500 h<br/>Dinámicas macro y cliodinámica<br/>Crecimiento unificado · Ciclos · Elección pública"]
 
     H1 --> H2 --> H3 --> H4
@@ -115,30 +115,31 @@ Cada fase de validación tiene sus propios criterios, y todas comparten cuatro:
 * **Para calentar:** [La paradoja de Simpson en Berkeley](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/01-berkeley/), [El talento y el esfuerzo de los admitidos](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/03-berkson/), [¿Sirven las clases particulares?](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/04-clases-particulares/), [¿Cuántas generaciones dura la cuna?](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/37-movilidad-markov/), [El jardín de senderos que se bifurcan](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/66-el-jardin-de-senderos/) y [¿Da el bootstrap más potencia que la t de Student?](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/78-mas-potencia-que-la-t/).
 :::
 
-### Hito III: mecanismos micro y teoría estratégica (~600 horas netas)
+### Hito III: mecanismos micro, cultura y teoría estratégica (~700 horas netas)
 
 **Meta:** modelar la interacción de agentes discretos sin recurrir a entidades holistas.
 
-**En el currículo:** asignaturas [2.2](curriculo.qmd#asignatura-2-2), [2.3](curriculo.qmd#asignatura-2-3), [3.1](curriculo.qmd#asignatura-3-1) y [3.2](curriculo.qmd#asignatura-3-2).
+**En el currículo:** asignaturas [2.2](curriculo.qmd#asignatura-2-2), [2.3](curriculo.qmd#asignatura-2-3), [3.1](curriculo.qmd#asignatura-3-1), [3.2](curriculo.qmd#asignatura-3-2) y [3.5](curriculo.qmd#asignatura-3-5).
 
 * **Sociología analítica (DBO):** deseos, creencias y oportunidades como motores generativos de regularidades macro. La estratificación educativa de [Breen y Goldthorpe](biblioteca.qmd#breen1997explaining) sirve de banco de pruebas: la decisión de seguir estudiando como elección racional con recursos desiguales. *Textos:* James S. Coleman — [*Foundations of Social Theory*](biblioteca.qmd#coleman1990foundations) (capítulos centrales de la barca y el intercambio de control); Peter Hedström — [*Dissecting the Social*](biblioteca.qmd#hedstrom2005dissecting); Jon Elster — [*Explaining Social Behavior*](biblioteca.qmd#elster2015explaining).
 * **Teoría de juegos estratégica y evolutiva:** equilibrios de Nash, juegos repetidos, dinámica de réplica y normas sociales. La regla de Hamilton, la reciprocidad y las señales costosas se derivan en lugar de citarse como axiomas, con poco más que álgebra de bachillerato y problemas resueltos al final de cada capítulo. *Textos:* Robert Gibbons — [*Game Theory for Applied Economists*](biblioteca.qmd#gibbons1992game); Richard McElreath & Robert Boyd — [*Mathematical Models of Social Evolution*](biblioteca.qmd#mcelreath2007mathematical).
 * **Teoría de redes sociales:** homofilia, centralidad, difusión, modelos de umbrales y contagio complejo. *Textos:* Damon Centola — [*How Behavior Spreads*](biblioteca.qmd#centola2018how), de principio a fin; Matthew O. Jackson — [*Social and Economic Networks*](biblioteca.qmd#jackson2008social), como consulta.
 * **Modelado formal y basado en agentes:** traducir una conjetura verbal sobre contagio, polarización, segregación o normas a un sistema de ecuaciones y a una simulación, y contrastar lo que cada uno predice. Es la puerta de entrada al proyecto de validación. *Texto:* Paul E. Smaldino — [*Modeling Social Behavior*](biblioteca.qmd#smaldino2023modeling).
+* **Evolución cultural:** herencia dual, deriva cultural, sesgos de transmisión por contenido, conformidad y prestigio, pérdida tecnológica por demografía y coevolución gen-cultura, extendiendo las recursiones de McElreath y Boyd y los agentes de Smaldino. *Textos:* Alex Mesoudi — [*Cultural Evolution*](biblioteca.qmd#mesoudi2011cultural); Alex Mesoudi — *Simulation Models of Cultural Evolution in R*, del área secundaria de la biblioteca (abierto en línea, con modelos para reimplementar en Julia).
 
 ::: {.callout-important}
 **Fase de validación III.** Programar en la terminal una simulación de agentes que reproduzca la emergencia de una norma cooperativa o de un patrón de segregación espacial a partir de reglas individuales microscópicas. Con el método de Smaldino, formular antes la versión analítica del mismo mecanismo y contrastar su predicción con la de la simulación: la discrepancia entre ambas forma parte del informe.
 
 * **Datos:** no hacen falta. Si se calibra, los de un censo por secciones bastan para la segregación.
 * **Se supera si** la regla de cada agente pasa pruebas unitarias con el paquete `Test` de Julia sobre casos calculados a mano. Los resultados deben sacarse sobre muchas réplicas con semillas distintas, con su dispersión, nunca sobre una sola ejecución. Donde se cumplen los supuestos del modelo analítico (como una población grande y bien mezclada), la simulación debe reproducir su predicción dentro del error de Monte Carlo. Por último, un barrido de al menos un parámetro mostrará dónde se separan las dos versiones y por qué.
-* **Para calentar:** [La segregación de Schelling](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/05-schelling/), [Los umbrales de Granovetter](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/02-granovetter/), [Halcones y palomas](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/12-halcon-paloma/) y [Por qué una buena idea no se extiende sola](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/45-conformidad-y-prestigio/).
+* **Para calentar:** [La segregación de Schelling](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/05-schelling/), [Los umbrales de Granovetter](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/02-granovetter/), [Halcones y palomas](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/12-halcon-paloma/), [Por qué Tasmania perdió tecnología](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/39-tasmania/) y [Por qué una buena idea no se extiende sola](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/problemas/45-conformidad-y-prestigio/).
 :::
 
 ### Hito IV: dinámicas macro y cliodinámica (~500 horas netas)
 
 **Meta:** integrar la historia económica cuantitativa, las restricciones malthusianas y los sistemas dinámicos.
 
-**En el currículo:** asignaturas [3.4](curriculo.qmd#asignatura-3-4), [3.5](curriculo.qmd#asignatura-3-5), [4.1](curriculo.qmd#asignatura-4-1) y [4.5](curriculo.qmd#asignatura-4-5).
+**En el currículo:** asignaturas [3.4](curriculo.qmd#asignatura-3-4), [4.1](curriculo.qmd#asignatura-4-1) y [4.5](curriculo.qmd#asignatura-4-5), más la [tesis de grado](curriculo.qmd#tesis-de-grado).
 
 * **Trampa malthusiana y crecimiento unificado:** la Gran Divergencia y la salida del régimen de subsistencia. *Textos:* Oded Galor — [*Unified Growth Theory*](biblioteca.qmd#galor2011unified); Gregory Clark — [*A Farewell to Alms*](biblioteca.qmd#clark2007farewell).
 * **Sistemas dinámicos y cliodinámica:** ecuaciones diferenciales no lineales, sobreproducción de élites, ciclos seculares y compresiones violentas de la desigualdad. *Textos:* Peter Turchin & Sergey A. Nefedov — [*Secular Cycles*](biblioteca.qmd#turchin2009secular); Steven H. Strogatz — [*Nonlinear Dynamics and Chaos*](biblioteca.qmd#strogatz2015nonlinear); Walter Scheidel — [*The Great Leveler*](biblioteca.qmd#scheidel2017great).
@@ -154,15 +155,15 @@ Cada fase de validación tiene sus propios criterios, y todas comparten cuatro:
 
 ### Para ir más allá
 
-La guía es un atajo deliberado. Cubre catorce de las veinte asignaturas del [currículo](curriculo.qmd), y no todas con todos sus textos: lo que deja fuera no es secundario, pero cabe después, cuando el itinerario ya se sostiene. Estas ampliaciones quedan fuera del presupuesto de 2.600 horas, y cada una dice en qué momento conviene abrirla.
+La guía es un atajo deliberado. Cubre catorce de las veinte asignaturas del [currículo](curriculo.qmd) y la tesis, y no todas con todos sus textos: lo que deja fuera no es secundario, pero cabe después, cuando el itinerario ya se sostiene. Estas ampliaciones quedan fuera del presupuesto de 2.700 horas, y cada una dice en qué momento conviene abrirla.
 
 * **Antes de empezar, si nunca has programado.** Ben Lauwens & Allen B. Downey — [*Think Julia*](biblioteca.qmd#lauwens2019think), antes que Kamiński, que da el lenguaje por sabido.
 * **Antes del hito II, si nunca has usado R.** Michael Freeman & Joel Ross — [*Programming Skills for Data Science*](biblioteca.qmd#freeman2019programming), para llegar a la regresión y la inferencia sin pelearse con la sintaxis.
 * **Antes del hito II (y sin falta antes del III), si el cálculo del bachillerato se ha oxidado.** Carl P. Simon & Lawrence Blume — [*Mathematics for Economists*](biblioteca.qmd#simon1994mathematics): Evans y Rosenthal, Gibbons y Strogatz dan por sabidas las derivadas parciales y la optimización con restricciones.
 * **Con el hito I.** Claude E. Shannon — [«A Mathematical Theory of Communication»](biblioteca.qmd#shannon1948mathematical), la entropía y la información mutua en su texto fundacional; Samuel H. Preston, Patrick Heuveline & Michel Guillot — [*Demography*](biblioteca.qmd#preston2001demography), la demografía de Wachter con más aparato; y Göran Broström — [*Event History Analysis with R*](biblioteca.qmd#brostrom2021event), que lleva la tabla de vida a las historias individuales.
 * **Después del hito II, con R.** Melinda C. Mills, Nicola Barban & Felix C. Tropf — [*An Introduction to Statistical Genetic Data Analysis*](biblioteca.qmd#mills2020introduction), que pone en código lo que Plomin cuenta en prosa, junto al estudio entre hermanos de [Howe et al.](biblioteca.qmd#howe2022withinsibship); A. Alexander Beaujean — [*Latent Variable Modeling Using R*](biblioteca.qmd#beaujean2014latent), la psicometría y la invariancia de la medida; y Richard McElreath — [*Statistical Rethinking*](biblioteca.qmd#mcelreath2020statistical), la inferencia bayesiana que Evans y Rosenthal dejan en un capítulo.
-* **Con el hito III.** Richard Swedberg — [*The Art of Social Theory*](biblioteca.qmd#swedberg2014art), para pasar de la observación a la conjetura sobre un mecanismo antes de formalizarlo; Scott E. Page — [*The Model Thinker*](biblioteca.qmd#page2018model), como catálogo transversal de familias de modelos antes de entrar en agentes; y Gianluca Manzo — [*Agent-Based Models and Causal Inference*](biblioteca.qmd#manzo2022agentbased), para reconectar la simulación generativa con la identificación causal.
-* **Con el hito IV.** Mancur Olson — [*The Logic of Collective Action*](biblioteca.qmd#olson2020logic), el dilema de la acción colectiva al que responde Ostrom; Dennis C. Mueller — [*Public Choice III*](biblioteca.qmd#mueller2003public), de consulta, para la búsqueda de rentas y la burocracia; Elinor Ostrom — [*Governing the Commons*](biblioteca.qmd#ostrom1990governing), sobre los comunes que se gobiernan sin Estado ni mercado; Vaclav Smil — [*Energy and Civilization*](biblioteca.qmd#smil2017energy), sobre las restricciones energéticas de la historia económica; y Peter Turchin — *Historical Dynamics*, del área secundaria de la biblioteca, el puente en ecuaciones entre Strogatz y los casos de *Secular Cycles*. Para el estándar de replicabilidad de la tesis (4.5), los tres artículos fundacionales: [Ioannidis](biblioteca.qmd#ioannidis2005why), [Simmons, Nelson y Simonsohn](biblioteca.qmd#simmons2011falsepositive) y la [Open Science Collaboration](biblioteca.qmd#opensciencecollaboration2015estimating).
+* **Con el hito III.** Richard Swedberg — [*The Art of Social Theory*](biblioteca.qmd#swedberg2014art), para pasar de la observación a la conjetura sobre un mecanismo antes de formalizarlo; Scott E. Page — [*The Model Thinker*](biblioteca.qmd#page2018model), como catálogo transversal de familias de modelos antes de entrar en agentes; Gianluca Manzo — [*Agent-Based Models and Causal Inference*](biblioteca.qmd#manzo2022agentbased), para reconectar la simulación generativa con la identificación causal; y, para la derivación formal y la evidencia empírica de la evolución cultural, Robert Boyd & Peter J. Richerson — *Culture and the Evolutionary Process*, Alberto Acerbi, Alex Mesoudi & Marco Smolla — *Individual-Based Models of Cultural Evolution*, Joseph Henrich — *The Secret of Our Success* y Kevin N. Laland — *Darwin's Unfinished Symphony* (los cuatro del área secundaria de la biblioteca), junto a Ara Norenzayan — [*Big Gods*](biblioteca.qmd#norenzayan2013big).
+* **Con el hito IV.** Mancur Olson — [*The Logic of Collective Action*](biblioteca.qmd#olson2020logic), el dilema de la acción colectiva al que responde Ostrom; Dennis C. Mueller — [*Public Choice III*](biblioteca.qmd#mueller2003public), de consulta, para la búsqueda de rentas y la burocracia; Elinor Ostrom — [*Governing the Commons*](biblioteca.qmd#ostrom1990governing), sobre los comunes que se gobiernan sin Estado ni mercado; Vaclav Smil — [*Energy and Civilization*](biblioteca.qmd#smil2017energy), sobre las restricciones energéticas de la historia económica; y Peter Turchin — *Historical Dynamics*, del área secundaria de la biblioteca, el puente en ecuaciones entre Strogatz y los casos de *Secular Cycles*. Para el estándar de replicabilidad de la tesis de grado, los tres artículos fundacionales: [Ioannidis](biblioteca.qmd#ioannidis2005why), [Simmons, Nelson y Simonsohn](biblioteca.qmd#simmons2011falsepositive) y la [Open Science Collaboration](biblioteca.qmd#opensciencecollaboration2015estimating).
 * **Cuando la simulación del hito III se vuelva lenta.** Christopher Rackauckas — [*Parallel Computing and Scientific Machine Learning*](biblioteca.qmd#rackauckas2026parallel), en sus capítulos de rendimiento y paralelismo. Lo acompaña Jennifer Bryan — [«Excuse Me, Do You Have a Moment to Talk About Version Control?»](biblioteca.qmd#bryan2018excuse).
 * **Después de la tesis.** Matthew J. Salganik — [*Bit by Bit*](biblioteca.qmd#salganik2018bit) y Sharon L. Lohr — [*Sampling*](biblioteca.qmd#lohr2021sampling), para evaluar políticas con encuestas, registros y experimentos; y Justin Grimmer, Margaret E. Roberts & Brandon M. Stewart — [*Text as Data*](biblioteca.qmd#grimmer2022text), con Daniel Jurafsky & James H. Martin — [*Speech and Language Processing*](biblioteca.qmd#jurafsky2026speech) de consulta, para tratar el texto como dato.
 

@@ -1,7 +1,7 @@
 ---
 title: "Currículo"
-subtitle: "Estructura de 4 años y 20 asignaturas del grado en ciencias sociales analíticas y cuantitativas"
-description: "Cuatro años y 20 asignaturas: Julia para el cómputo y R para la estadística aplicada, pocos textos matriz con un cuaderno reproducible por materia, y el mecanismo separado de la identificación causal."
+subtitle: "Estructura de 4 años, 20 asignaturas y tesis de grado en ciencias sociales analíticas y cuantitativas"
+description: "Cuatro años, 20 asignaturas y tesis de grado: Julia para el cómputo y R para la estadística aplicada, pocos textos matriz con un cuaderno reproducible por materia, y el mecanismo separado de la identificación causal."
 format:
   html:
     toc: true
@@ -20,9 +20,9 @@ El plan de estudios de la **Nueva Somosaguas** es un itinerario técnico cerrado
 
 **Julia** es el lenguaje vehicular del grado para el cálculo numérico, el álgebra lineal, los modelos basados en agentes, las ecuaciones diferenciales y el cómputo de alto rendimiento: con un solo lenguaje se prototipa y se escala, sin reescribir el modelo en otro más rápido. **R** se usa donde están sus textos y su ecosistema: la estadística aplicada, la econometría tabular, la bioestadística y la psicometría. Los manuales de inferencia, regresión y variables latentes del grado traen su código en R, y traducirlo no añade nada. Desde el primer curso se trabaja con los dos, y cada asignatura usa uno en su cuaderno:
 
-* **Julia:** 1.1, 1.2, 1.4, 1.5, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 4.1 y 4.3.
+* **Julia:** 1.1, 1.2, 1.4, 1.5, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 4.1, 4.3 y 4.5.
 * **R:** 1.3, 2.1, 2.4, 2.5, 4.2 y 4.4.
-* **A elegir:** la 3.3 (en R con Stan, como viene en el manual, o en Julia con Turing.jl) y la tesis.
+* **A elegir:** la 3.3 (en R con Stan, como viene en el manual, o en Julia con Turing.jl) y la tesis de grado.
 
 Los [problemas interactivos](https://nuevasomosaguas.github.io/laboratorios-y-simulaciones/) son abiertos y van aparte. Están en R porque se ejecutan en el navegador con webR, sin instalar nada, y así cualquiera puede resolverlos desde cualquier ordenador; Julia todavía no corre en el navegador con la misma facilidad.
 
@@ -47,7 +47,7 @@ Cada asignatura se apoya en un cuaderno computacional reproducible y en pocos te
 
 ## 2. Estructura curricular
 
-Cinco asignaturas por curso, tesis incluida.
+Cinco asignaturas por curso, más la tesis de grado al cierre de cuarto.
 
 El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entrada en cálculo, álgebra matricial, probabilidad, tablas de vida y programación en Julia sobre la terminal; las asignaturas del curso retoman esos fundamentos con aparato completo y demostración. Quien llega del Bachillerato de Ciencias Sociales, con Matemáticas Aplicadas a las Ciencias Sociales II, empieza por su [prueba de nivel](https://nuevasomosaguas.github.io/bootcamp/diagnostico/), que dice qué repasar; quien llega del de Humanidades sin matemáticas, por el [puente](https://nuevasomosaguas.github.io/bootcamp/puente/), que termina en la misma prueba.
 
@@ -55,15 +55,15 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entr
 |:---|:---|:---|
 | **Primer año** | *Fundamentos formales y restricciones materiales* | Cálculo, álgebra lineal computacional, probabilidad axiomática, demografía formal y estructuras de datos. |
 | **Segundo año** | *Microfundamentos, biología y diseño causal* | Genética cuantitativa, mecanismos DBO, teoría de juegos, inferencia causal y variables latentes. |
-| **Tercer año** | *Redes, agentes, instituciones y dinámica macro* | Redes, modelos de agentes, computación bayesiana, elección pública y transición demográfica. |
-| **Cuarto año** | *Síntesis estructural y validación empírica* | Cliodinámica, evaluación de políticas, cómputo de alto rendimiento, texto como dato y tesis. |
+| **Tercer año** | *Redes, agentes, evolución cultural e instituciones* | Redes, modelos de agentes, computación bayesiana, elección pública y evolución cultural. |
+| **Cuarto año** | *Síntesis estructural, macrohistoria y validación empírica* | Cliodinámica, evaluación de políticas, cómputo de alto rendimiento, texto como dato, transición demográfica y tesis de grado. |
 
 ---
 
 ### Primer año: fundamentos formales y restricciones materiales
 
 #### 1.1. Cálculo multivariante y optimización {#asignatura-1-1}
-* **Contenidos:** espacios euclídeos, gradientes, teorema de la función implícita y estática comparada, y optimización con y sin restricciones con multiplicadores de Lagrange; al final, ecuaciones en diferencias y diferenciales y la estabilidad de los equilibrios, que usan la dinámica de réplica de la 2.3, los modelos de ecuaciones de la 3.2 y Galor en la 3.5.
+* **Contenidos:** espacios euclídeos, gradientes, teorema de la función implícita y estática comparada, y optimización con y sin restricciones con multiplicadores de Lagrange; al final, ecuaciones en diferencias y diferenciales y la estabilidad de los equilibrios, que usan la dinámica de réplica de la 2.3, los modelos de ecuaciones de la 3.2, las recursiones de transmisión cultural de la 3.5 y Galor en la 4.5.
 * **Texto matriz:** Carl P. Simon & Lawrence Blume — *Mathematics for Economists*, hasta sus capítulos 23 a 25, autovalores y dinámica; Strogatz retoma la parte no lineal en la 4.1.
 
 #### 1.2. Álgebra lineal computacional {#asignatura-1-2}
@@ -120,7 +120,7 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entr
 
 ---
 
-### Tercer año: redes, agentes, instituciones y dinámica macro
+### Tercer año: redes, agentes, evolución cultural e instituciones
 
 #### 3.1. Teoría de redes sociales y difusión {#asignatura-3-1}
 * **Contenidos:** topología de grafos, medidas de centralidad, modelos de homofilia, umbrales de difusión de Granovetter, contagio complejo y juegos sobre redes.
@@ -142,14 +142,16 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entr
 * **Textos matriz:** James M. Buchanan & Gordon Tullock — *The Calculus of Consent*; Dennis C. Mueller — *Public Choice III*; Elinor Ostrom — *Governing the Commons*.
 * **Lectura:** Mancur Olson — *The Logic of Collective Action*, el dilema del polizón y de la acción colectiva al que responde Ostrom.
 
-#### 3.5. Transición demográfica y macroeconomía malthusiana {#asignatura-3-5}
-* **Contenidos:** límites malthusianos, trampas de subsistencia, transición demográfica, la Gran Divergencia y modelos unificados de crecimiento.
-* **Textos matriz:** Oded Galor — *Unified Growth Theory*; Gregory Clark — *A Farewell to Alms*.
-* **Lectura:** Vaclav Smil — *Energy and Civilization*, para las restricciones energéticas detrás de la salida del régimen malthusiano.
+#### 3.5. Evolución cultural y coevolución gen-cultura {#asignatura-3-5}
+* **Contenidos:** teoría de la herencia dual, transmisión vertical, oblicua y horizontal, deriva cultural y modelos neutrales, sesgos de transmisión por contenido, conformidad y prestigio, acumulación y pérdida cultural dependiente del tamaño poblacional, selección cultural entre grupos con la ecuación de Price, construcción de nicho y coevolución gen-cultura. Retoma la dinámica de réplica y la ecuación de Price de la 2.3 y los agentes de la 3.2 para aplicarlos a la herencia cultural.
+* **Textos matriz:** Alex Mesoudi — *Cultural Evolution*, para el marco empírico y la síntesis entre micro y macroevolución; Robert Boyd & Peter J. Richerson — *Culture and the Evolutionary Process*, del área secundaria de la biblioteca, para derivar en recursiones los sesgos de transmisión y la coevolución gen-cultura; Alberto Acerbi, Alex Mesoudi & Marco Smolla — *Individual-Based Models of Cultural Evolution* (con el tutorial abierto en línea *Simulation Models of Cultural Evolution in R* de Alex Mesoudi), ambos del área secundaria, cuyos modelos en R se reimplementan en Julia.
+* **Lectura preliminar:** Peter J. Richerson & Robert Boyd — *Not by Genes Alone*, del área secundaria de la biblioteca.
+* **Lecturas:** Joseph Henrich — *The Secret of Our Success*, del área secundaria, sobre el cerebro colectivo y la pérdida tecnológica por demografía; Kevin N. Laland — *Darwin's Unfinished Symphony*, del área secundaria, para la construcción de nicho y bucles como la persistencia de la lactasa; Ara Norenzayan — *Big Gods*, sobre la evolución cultural de la religión y la cooperación entre desconocidos.
+* **Práctica:** programar en Julia las recursiones analíticas y las simulaciones basadas en individuos de deriva cultural, sesgo conformista, sesgo de prestigio y pérdida tecnológica dependiente de la población, contrastando cada simulación con su equilibrio analítico.
 
 ---
 
-### Cuarto año: síntesis estructural y validación empírica
+### Cuarto año: síntesis estructural, macrohistoria y validación empírica
 
 #### 4.1. Cliodinámica y sistemas dinámicos históricos {#asignatura-4-1}
 * **Contenidos:** ecuaciones diferenciales no lineales acopladas, ciclos sociopolíticos seculares, sobreproducción de élites, compresiones violentas de la desigualdad y calibración paramétrica con series históricas.
@@ -172,7 +174,12 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entr
 * **Textos matriz:** Justin Grimmer, Margaret E. Roberts & Brandon M. Stewart — *Text as Data*, eje del cuaderno en R; Daniel Jurafsky & James H. Martin — *Speech and Language Processing*, de consulta para entender por dentro los modelos probabilísticos, los *embeddings* y la arquitectura *Transformer* sin reimplementarlos en R.
 * **Práctica:** medición validada frente a codificación humana sobre un archivo legislativo o notarial completo.
 
-#### 4.5. Tesis de grado {#asignatura-4-5}
+#### 4.5. Transición demográfica y macroeconomía malthusiana {#asignatura-4-5}
+* **Contenidos:** límites malthusianos, trampas de subsistencia, transición demográfica, la Gran Divergencia y modelos unificados de crecimiento.
+* **Textos matriz:** Oded Galor — *Unified Growth Theory*; Gregory Clark — *A Farewell to Alms*.
+* **Lectura:** Vaclav Smil — *Energy and Civilization*, para las restricciones energéticas detrás de la salida del régimen malthusiano.
+
+#### Tesis de grado {#tesis-de-grado}
 * **Contenidos:** desarrollo de un modelo analítico original o replicación crítica de un resultado de la literatura empírica.
 * **Lecturas:** John P. A. Ioannidis — «Why Most Published Research Findings Are False»; Joseph P. Simmons, Leif D. Nelson & Uri Simonsohn — «False-Positive Psychology»; Open Science Collaboration — «Estimating the Reproducibility of Psychological Science».
 * **Síntesis:** Scott E. Page — *The Model Thinker* (caps. 1 a 3 y 29), para elegir y combinar varios modelos sobre el problema de la tesis sin quedarse atado a uno solo.

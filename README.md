@@ -18,7 +18,7 @@
 
 La **Nueva Somosaguas** es una facultad abierta de ciencias sociales analíticas y cuantitativas: un plan de estudios completo y publicado en código. Se apoya en la **consiliencia** de E. O. Wilson: la continuidad entre las matemáticas, la biología evolutiva, los micro-mecanismos de decisión y la historia cuantitativa de gran escala.
 
-Son **cuatro cursos y 20 asignaturas**, cada una con pocos textos matriz (al menos uno se lee entero) y un cuaderno reproducible. El programa incluye además doce semanas de nivelación previa y un itinerario autodidacta con presupuesto de horas declarado.
+Son **cuatro cursos, 20 asignaturas y la tesis de grado**, cada una con pocos textos matriz (al menos uno se lee entero) y un cuaderno reproducible. El programa incluye además doce semanas de nivelación previa y un itinerario autodidacta con presupuesto de horas declarado.
 
 El criterio de admisión de cualquier contenido es el mismo en todo el sitio: si un modelo no se deriva en la pizarra y no compila en la terminal, no entra.
 
@@ -45,6 +45,7 @@ El criterio de admisión de cualquier contenido es el mismo en todo el sitio: si
 
 4. **Síntesis generativa y macrohistoria biofísica**
    * Modelos basados en agentes y contagio complejo (Joshua Epstein, Schelling, Smaldino, Railsback y Grimm, Centola).
+   * Evolución cultural y coevolución gen-cultura (Boyd y Richerson, Mesoudi, Henrich).
    * Cliodinámica, sobreproducción de élites y compresiones de la desigualdad (Turchin y Nefedov; Scheidel).
    * Historia económica cuantitativa y contabilidad biofísica (Smil, Wrigley, Galor, Clark).
 
@@ -59,7 +60,7 @@ El sitio se compila con **Quarto** y una hoja de estilos propia de inspiración 
 ```text
 nuevasomosaguas/
 ├── index.qmd               Portada: los cuatro pilares y el mapa del dominio
-├── curriculo.qmd           Plan de estudios: 4 cursos, 20 asignaturas
+├── curriculo.qmd           Plan de estudios: 4 cursos, 20 asignaturas y tesis de grado
 ├── bootcamp.qmd            Nivelación de verano: 3 fases, 12 semanas
 ├── guia_autodidacta.qmd    Itinerario en solitario: 4 hitos con pruebas de paso
 ├── laboratorios.qmd        Cinco laboratorios ejecutables en Julia y SQL
