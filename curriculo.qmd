@@ -84,84 +84,100 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entr
 ### Primer año: fundamentos formales y restricciones materiales
 
 #### 1.1. Cálculo multivariante y optimización {#asignatura-1-1}
-* **Contenidos:** espacios euclídeos, gradientes, teorema de la función implícita y estática comparada, y optimización con y sin restricciones con multiplicadores de Lagrange; al final, ecuaciones en diferencias y diferenciales y la estabilidad de los equilibrios, que usan la dinámica de réplica de la 2.3, los modelos de ecuaciones de la 3.2, las recursiones de transmisión cultural de la 3.5 y Galor en la 4.5.
+* **Contenidos:** espacios euclídeos, gradientes, hessianas, teorema de la función implícita y estática comparada, y optimización con y sin restricciones con multiplicadores de Lagrange y condiciones de Kuhn-Tucker; al final, ecuaciones en diferencias y diferenciales y la estabilidad de los equilibrios, que usan la dinámica de réplica de la 2.3, los modelos de ecuaciones de la 3.2, las recursiones de transmisión cultural de la 3.5 y Galor en la 4.5.
 * **Texto matriz:** Carl P. Simon & Lawrence Blume — *Mathematics for Economists*, hasta sus capítulos 23 a 25, autovalores y dinámica; Strogatz retoma la parte no lineal en la 4.1.
+* **Práctica:** implementar en Julia descenso por gradiente y Newton-Raphson para resolver un problema de asignación con restricciones y analizar la estabilidad local de un sistema en diferencias, contrastando la solución numérica con la analítica.
 
 #### 1.2. Álgebra lineal computacional {#asignatura-1-2}
-* **Contenidos:** espacios vectoriales, proyecciones ortogonales, descomposiciones matriciales (LU, QR, SVD), autovalores y matrices de Markov aplicadas a transiciones sociales.
-* **Texto matriz:** Gilbert Strang — *Linear Algebra and Its Applications*, con implementación en Julia.
+* **Contenidos:** espacios vectoriales, proyecciones ortogonales, mínimos cuadrados, descomposiciones matriciales (LU, QR, SVD), determinantes, autovalores y matrices de Markov aplicadas a movilidad y transiciones sociales.
+* **Textos matriz:** Gilbert Strang — *Linear Algebra and Its Applications*, eje del curso con determinantes y autovalores; Stephen Boyd & Lieven Vandenberghe — *Introduction to Applied Linear Algebra*, en los bloques de mínimos cuadrados, proyecciones y código numérico.
+* **Práctica:** programar en Julia la factorización QR por Gram-Schmidt modificado y el método de la potencia sobre una matriz real de transiciones ocupacionales o de proyección poblacional, comprobando ortogonalidad, distribución estacionaria y velocidad de convergencia frente a `LinearAlgebra`.
 
 #### 1.3. Probabilidad axiomática, inferencia y teoría de la información {#asignatura-1-3}
 * **Contenidos:** espacios de probabilidad, variables aleatorias discretas y continuas, distribuciones conjuntas, entropía de Shannon e información mutua; estimación, intervalos, contrastes y *bootstrap*, con la inferencia frecuentista y la bayesiana en paralelo.
 * **Textos matriz:** Joseph K. Blitzstein & Jessica Hwang — *Introduction to Probability*, para la probabilidad; Michael J. Evans & Jeffrey S. Rosenthal — *Probability and Statistics: The Science of Uncertainty*, para la inferencia que Blitzstein no cubre (caps. 5 a 9: verosimilitud, inferencia bayesiana, inferencia óptima y comprobación del modelo; los cuatro primeros repiten la probabilidad de Blitzstein).
 * **Síntesis:** Larry Wasserman — *All of Statistics*, del área secundaria de la biblioteca, para repasar al final lo aprendido y como obra de consulta.
 * **Lectura:** Claude E. Shannon — «A Mathematical Theory of Communication».
+* **Práctica:** simular en R distribuciones muestrales con colas pesadas, comparar la cobertura real de intervalos asintóticos frente a intervalos por *bootstrap* y calcular la entropía e información mutua de una tabla de contingencia demográfica.
 
 #### 1.4. Demografía formal y modelos poblacionales {#asignatura-1-4}
 * **Contenidos:** ecuación de Euler-Lotka, tablas de vida, matrices de proyección de Leslie, modelos de población estable y descomposición de tasas; al final, de la tabla de vida al análisis de supervivencia con datos individuales.
-* **Textos matriz:** Samuel H. Preston, Patrick Heuveline & Michel Guillot — *Demography*; Kenneth W. Wachter — *Essential Demographic Methods*.
+* **Textos matriz:** Samuel H. Preston, Patrick Heuveline & Michel Guillot — *Demography*, como referencia formal completa; Kenneth W. Wachter — *Essential Demographic Methods*, para los modelos matemáticos de población estable y renovación.
 * **Ampliación:** Göran Broström — *Event History Analysis with R* (2.ª edición, abierto en línea), que lleva la tabla de vida a las historias individuales: función de riesgo, censura a derecha y truncamiento a izquierda, diagramas de Lexis, estimadores de Kaplan-Meier y Nelson-Aalen, regresión de Cox y de Poisson, modelos de tiempo discreto, datos de registros históricos, causalidad y riesgos competitivos. Es el puente entre esta asignatura y la regresión de la 2.4. Su código está en R, pero aquí se lee por los métodos y el cuaderno sigue en Julia.
+* **Práctica:** construir en Julia una tabla de mortalidad de periodo desde microdatos brutos de defunciones y población del INE o la Human Mortality Database, resolver la ecuación de Euler-Lotka y comprobar que la tasa intrínseca $r$ coincide con el logaritmo del autovalor dominante de la matriz de Leslie.
 
 #### 1.5. Computación científica y estructuras de datos {#asignatura-1-5}
-* **Contenidos:** complejidad temporal y espacial ($O(n)$), estructuras de datos, algoritmos de búsqueda y ordenación, y programación científica en Julia.
-* **Textos matriz:** Bogumił Kamiński — *Julia for Data Analysis*; Brian W. Kernighan & Rob Pike — *The Practice of Programming*.
-* **Lectura preliminar:** Ben Lauwens & Allen B. Downey — *Think Julia*, para quien necesite afianzar la programación en Julia antes del curso.
+* **Contenidos:** complejidad temporal y espacial ($O(n)$), estructuras de datos, algoritmos de búsqueda y ordenación, precisión en coma flotante, pruebas unitarias y programación científica en Julia desde la terminal de Unix.
+* **Textos matriz:** Bogumił Kamiński — *Julia for Data Analysis*, para tablas, tipos y flujos de datos en Julia; Brian W. Kernighan & Rob Pike — *The Practice of Programming*, para el diseño, la depuración y las pruebas.
+* **Lectura preliminar:** Ben Lauwens & Allen B. Downey — *Think Julia*, para afianzar el lenguaje antes del curso; William Shotts — *The Linux Command Line*, para la consola y las tuberías de Unix.
+* **Práctica:** escribir en Julia un paquete modular con pruebas automáticas y perfilado de rendimiento que procese un registro censal o administrativo de varios millones de filas, midiendo tiempo y memoria frente a una versión ingenua.
 
 ---
 
 ### Segundo año: microfundamentos, biología y diseño causal
 
 #### 2.1. Genética cuantitativa y arquitectura biológica {#asignatura-2-1}
-* **Contenidos:** modelos infinitesimales, heredabilidad en sentido estricto ($h^2$), descomposición de varianza fenotípica, puntuaciones poligénicas y sesgos por correlación e interacción gen-ambiente ($G \times E$); diseños entre hermanos para separar los efectos genéticos directos de la crianza y la estratificación.
-* **Textos matriz:** D. S. Falconer & Trudy F. C. Mackay — *Introduction to Quantitative Genetics*; Melinda C. Mills, Nicola Barban & Felix C. Tropf — *An Introduction to Statistical Genetic Data Analysis*.
+* **Contenidos:** equilibrio de Hardy-Weinberg, efecto Wahlund, modelos infinitesimales, heredabilidad en sentido estricto ($h^2$), descomposición ACE de la varianza fenotípica, puntuaciones poligénicas y sesgos por correlación e interacción gen-ambiente ($G \times E$); diseños entre hermanos para separar los efectos genéticos directos de la crianza y la estratificación.
+* **Textos matriz:** D. S. Falconer & Trudy F. C. Mackay — *Introduction to Quantitative Genetics*, para la teoría clásica de la varianza aditiva y la heredabilidad; Melinda C. Mills, Nicola Barban & Felix C. Tropf — *An Introduction to Statistical Genetic Data Analysis*, para el análisis estadístico con datos genómicos en R.
 * **Lectura preliminar:** Robert Plomin — *Blueprint*.
-* **Lectura:** Laurence J. Howe et al. — «Within-Sibship Genome-Wide Association Analyses Decrease Bias in Estimates of Direct Genetic Effects», para los diseños entre hermanos.
+* **Lecturas:** Eric Turkheimer — «Three Laws of Behavior Genetics and What They Mean» y Augustine Kong et al. — «The Nature of Nurture», ambos del área secundaria, sobre qué prueba y qué no prueba la heredabilidad y la crianza genética; Laurence J. Howe et al. — «Within-Sibship Genome-Wide Association Analyses Decrease Bias in Estimates of Direct Genetic Effects», para los diseños entre hermanos.
+* **Práctica:** simular en R cohortes de gemelos y tríos familiares con estratificación poblacional y crianza genética, estimar $h^2$ con el modelo ACE y comprobar cómo la comparación entre hermanos aísla el efecto genético directo donde la regresión poblacional falla.
 
 #### 2.2. Sociología analítica y mecanismos generativos {#asignatura-2-2}
 * **Contenidos:** individualismo metodológico estructural, esquema de Deseos, Creencias y Oportunidades (DBO), racionalidad acotada y transiciones micro-macro con la barca de Coleman; la estratificación y la movilidad de clase como banco de pruebas del DBO (Breen y Goldthorpe).
-* **Textos matriz:** James S. Coleman — *Foundations of Social Theory*; Peter Hedström — *Dissecting the Social*.
+* **Textos matriz:** James S. Coleman — *Foundations of Social Theory*, para la transición micro-macro y el intercambio de control; Peter Hedström — *Dissecting the Social*, para el programa formal DBO.
 * **Lectura preliminar:** Jon Elster — *Explaining Social Behavior*.
 * **Lecturas:** Richard Swedberg — *The Art of Social Theory*, para la fase de descubrimiento (pasar de la observación empírica a una conjetura sobre el mecanismo antes de formalizarla); Richard Breen & John H. Goldthorpe — «Explaining Educational Differentials: Towards a Formal Rational Action Theory», el banco de pruebas formal del DBO en estratificación educativa.
+* **Práctica:** formalizar y simular en Julia el modelo de aversión relativa al riesgo de Breen y Goldthorpe sobre transiciones educativas, variando costes de matrícula y expectativas de éxito para reproducir brechas de clase persistentes a igualdad de notas.
 
 #### 2.3. Teoría de juegos y comportamiento estratégico {#asignatura-2-3}
-* **Contenidos:** juegos estáticos y dinámicos con información completa e incompleta, equilibrios de Nash, juegos repetidos, equilibrios evolutivamente estables y dinámica de réplica; halcón-paloma, regla de Hamilton, reciprocidad directa e indirecta, señales costosas y selección entre grupos con la ecuación de Price.
-* **Textos matriz:** Robert Gibbons — *Game Theory for Applied Economists*, para el núcleo formal; Ken Binmore — *Playing for Real*, para negociación, fundamentos de la racionalidad y juegos evolutivos; Richard McElreath & Robert Boyd — *Mathematical Models of Social Evolution*.
+* **Contenidos:** juegos estáticos y dinámicos con información completa e incompleta, equilibrios de Nash y perfectos en subjuegos, juegos repetidos, equilibrios evolutivamente estables y dinámica de réplica; halcón-paloma, regla de Hamilton, reciprocidad directa e indirecta, señales costosas y selección entre grupos con la ecuación de Price. Sienta el aparato que retoman la elección pública (3.4) y la evolución cultural (3.5).
+* **Textos matriz:** Robert Gibbons — *Game Theory for Applied Economists*, para el núcleo formal; Ken Binmore — *Playing for Real*, para negociación, fundamentos de la racionalidad y juegos evolutivos; Richard McElreath & Robert Boyd — *Mathematical Models of Social Evolution*, para derivar paso a paso la evolución de la cooperación y el conflicto.
 * **Lectura preliminar:** Ken Binmore — *Game Theory: A Very Short Introduction*, del área secundaria de la biblioteca.
+* **Lectura:** Martin A. Nowak — *Evolutionary Dynamics*, del área secundaria, para profundizar en la dinámica del replicador en poblaciones finitas y redes.
+* **Práctica:** programar en Julia la dinámica del replicador y torneos del dilema del prisionero iterado con errores de ejecución, y comprobar el umbral $rb > c$ de la regla de Hamilton y la descomposición en niveles de la ecuación de Price.
 
 #### 2.4. Inferencia causal y diseño de investigación {#asignatura-2-4}
 * **Contenidos:** regresión lineal, logística y de conteos como comparación entre grupos y como predicción, con la simulación para expresar su incertidumbre; modelo de resultados potenciales de Rubin, identificación no paramétrica con grafos acíclicos dirigidos, regresión discontinua, variables instrumentales y diferencias en diferencias.
-* **Textos matriz:** Andrew Gelman, Jennifer Hill & Aki Vehtari — *Regression and Other Stories* (caps. 1 a 15 y 18 a 21: la regresión lineal y logística, la de Poisson y la binomial negativa para tasas y recuentos, y la inferencia causal; el diseño muestral y la postestratificación vuelven en la asignatura 4.2 con Lohr); Judea Pearl, Madelyn Glymour & Nicholas P. Jewell — *Causal Inference in Statistics*; Joshua D. Angrist & Jörn-Steffen Pischke — *Mostly Harmless Econometrics*.
+* **Textos matriz:** Andrew Gelman, Jennifer Hill & Aki Vehtari — *Regression and Other Stories* (caps. 1 a 15 y 18 a 21: la regresión lineal y logística, la de Poisson y la binomial negativa para tasas y recuentos, y la inferencia causal; el diseño muestral y la postestratificación vuelven en la asignatura 4.2 con Lohr); Judea Pearl, Madelyn Glymour & Nicholas P. Jewell — *Causal Inference in Statistics*, para DAGs y criterio de la puerta trasera; Joshua D. Angrist & Jörn-Steffen Pischke — *Mostly Harmless Econometrics*, para los estimadores cuasi-experimentales.
 * **Lectura preliminar:** Nick Huntington-Klein — *The Effect*.
+* **Lecturas:** Guido W. Imbens & Donald B. Rubin — *Causal Inference for Statistics, Social, and Biomedical Sciences*, como consulta formal de resultados potenciales; Carlos Cinelli, Andrew Forney & Judea Pearl — «A Crash Course in Good and Bad Controls», del área secundaria, para distinguir controles que cierran sesgos de los que los abren.
+* **Práctica:** replicar en R un diseño cuasi-experimental publicado con microdatos de panel o registros, declarando el DAG antes de estimar, contrastando sus independencias condicionales y calculando con un análisis de sensibilidad cuánto confusor no observado anularía el efecto.
 
 #### 2.5. Psicometría y modelización de variables latentes {#asignatura-2-5}
 * **Contenidos:** teoría clásica de los tests, análisis factorial exploratorio y confirmatorio, factor general ($g$), curvas características del ítem, matrices de covarianza de rasgos cognitivos y de personalidad, e invariancia de la medida entre grupos y cohortes.
 * **Texto matriz:** A. Alexander Beaujean — *Latent Variable Modeling Using R*.
 * **Lectura:** Denny Borsboom — *Measuring the Mind*, del área secundaria de la biblioteca, para los fundamentos conceptuales de la teoría clásica de los tests, las variables latentes y la validez de la medida.
-* **Práctica:** comparar el rendimiento académico entre cohortes de reformas educativas distintas, demostrando antes que las pruebas miden lo mismo en todas ellas: sin invariancia, un aparente declive puede ser un cambio de instrumento.
+* **Práctica:** comparar en R el rendimiento académico entre cohortes de reformas educativas distintas, demostrando antes que las pruebas miden lo mismo en todas ellas: sin invariancia, un aparente declive puede ser un cambio de instrumento.
 
 ---
 
 ### Tercer año: redes, agentes, evolución cultural e instituciones
 
 #### 3.1. Teoría de redes sociales y difusión {#asignatura-3-1}
-* **Contenidos:** topología de grafos, medidas de centralidad, modelos de homofilia, umbrales de difusión de Granovetter, contagio complejo y juegos sobre redes.
-* **Textos matriz:** Damon Centola — *How Behavior Spreads*; Matthew O. Jackson — *Social and Economic Networks*.
+* **Contenidos:** topología de grafos, medidas de centralidad, modelos de homofilia y mundo pequeño, formación de redes, promedios de DeGroot, umbrales de difusión de Granovetter, contagio complejo y juegos sobre redes.
+* **Textos matriz:** Damon Centola — *How Behavior Spreads*, para la evidencia y la lógica del contagio complejo; Matthew O. Jackson — *Social and Economic Networks*, para la teoría formal de grafos, centralidad y juegos en red.
 * **Lecturas:** Mark S. Granovetter — «The Strength of Weak Ties» y «Threshold Models of Collective Behavior»; Duncan J. Watts & Steven H. Strogatz — «Collective Dynamics of "Small-World" Networks»; Damon Centola & Michael Macy — «Complex Contagions and the Weakness of Long Ties».
+* **Práctica:** construir en Julia grafos de mundo pequeño y redes con homofilia, y comparar la velocidad y el alcance de un contagio simple frente a un contagio complejo al añadir lazos largos, midiendo cuándo los atajos aceleran la difusión y cuándo la frenan.
 
 #### 3.2. Modelos basados en agentes y sistemas complejos {#asignatura-3-2}
 * **Contenidos:** autómatas celulares, segregación espacial de Schelling, contagio y polarización, modelos de ecuaciones frente a modelos de agentes, modelos generativos *Agent_Zero* y calibración de dinámicas emergentes.
-* **Textos matriz:** Joshua M. Epstein — *Generative Social Science*; Paul E. Smaldino — *Modeling Social Behavior*, para ecuaciones y agentes en paralelo; Steven F. Railsback & Volker Grimm — *Agent-Based and Individual-Based Modeling*, para protocolo de diseño ODD, calibración y análisis de sensibilidad. Los dos últimos usan NetLogo y sus modelos se reimplementan en Agents.jl.
+* **Textos matriz:** Joshua M. Epstein — *Generative Social Science*, para el programa generativo; Paul E. Smaldino — *Modeling Social Behavior*, para ecuaciones y agentes en paralelo; Steven F. Railsback & Volker Grimm — *Agent-Based and Individual-Based Modeling*, para protocolo de diseño ODD, calibración y análisis de sensibilidad. Los dos últimos usan NetLogo y sus modelos se reimplementan en Agents.jl.
 * **Lectura preliminar:** Scott E. Page — *The Model Thinker*, como catálogo transversal de familias de modelos (umbrales, redes, difusión, cadenas de Markov, funciones de Lyapunov, aprendizaje y paisajes escabrosos) antes de pasar a la implementación de agentes.
 * **Lecturas:** Joshua M. Epstein — *Agent_Zero: Toward Neurocognitive Foundations for Generative Social Science*; Gianluca Manzo — *Agent-Based Models and Causal Inference*, para el paso de vuelta entre validación generativa e identificación causal.
+* **Práctica:** implementar en Julia con `Agents.jl` un modelo documentado con protocolo ODD (segregación espacial o emergencia de normas), probar sus reglas con pruebas unitarias, contrastarlo con su versión analítica en población bien mezclada y mostrar dónde se separan ambas versiones.
 
 #### 3.3. Inferencia bayesiana y computación MCMC {#asignatura-3-3}
-* **Contenidos:** teorema de Bayes sobre distribuciones continuas, *priors* débilmente informativos y regularizadores, modelos jerárquicos y multinivel, y muestreo de la posterior: de Metropolis y Gibbs al Monte Carlo hamiltoniano.
+* **Contenidos:** teorema de Bayes sobre distribuciones continuas, *priors* débilmente informativos y regularizadores, modelos jerárquicos y multinivel con encogimiento parcial, diagnóstico de cadenas ($\hat{R}$, tamaño muestral efectivo, divergencias) y muestreo de la posterior: de Metropolis y Gibbs al Monte Carlo hamiltoniano.
 * **Texto matriz:** Richard McElreath — *Statistical Rethinking*, en R con Stan como viene en el manual, o portado a Turing.jl.
+* **Lecturas:** Edwin T. Jaynes — *Probability Theory: The Logic of Science*, como fundamento lógico de la inferencia bayesiana; John K. Kruschke — *Doing Bayesian Data Analysis*, del área secundaria, como apoyo paso a paso en modelos jerárquicos.
+* **Práctica:** programar a mano un muestreador de Metropolis-Hastings en un modelo sencillo y ajustar después en Stan o Turing.jl un modelo jerárquico sobre datos agrupados por municipios o escuelas, comparando sus predicciones fuera de muestra frente a estimaciones sin encogimiento y con agrupamiento total.
 
 #### 3.4. Teoría de la elección pública e instituciones {#asignatura-3-4}
-* **Contenidos:** agregación de preferencias, teorema de imposibilidad de Arrow, modelos del votante mediano, búsqueda de rentas, fallos del Estado y gobierno de los recursos comunes.
-* **Textos matriz:** James M. Buchanan & Gordon Tullock — *The Calculus of Consent*; Dennis C. Mueller — *Public Choice III*; Elinor Ostrom — *Governing the Commons*.
-* **Lectura:** Mancur Olson — *The Logic of Collective Action*, el dilema del polizón y de la acción colectiva al que responde Ostrom.
+* **Contenidos:** agregación de preferencias, paradoja de Condorcet, teorema de imposibilidad de Arrow, modelos del votante mediano, búsqueda de rentas, fallos del Estado, falsificación de preferencias y gobierno de los recursos comunes.
+* **Textos matriz:** James M. Buchanan & Gordon Tullock — *The Calculus of Consent*, para las reglas constitucionales y los costes de decisión; Dennis C. Mueller — *Public Choice III*, como referencia formal de votación, burocracia y búsqueda de rentas; Elinor Ostrom — *Governing the Commons*, para el autogobierno institucional de bienes comunes.
+* **Lecturas:** Mancur Olson — *The Logic of Collective Action*, el dilema del polizón y de la acción colectiva al que responde Ostrom; Timur Kuran — *Private Truths, Public Lies*, sobre la falsificación de preferencias y los derrumbes súbitos de consensos públicos.
+* **Práctica:** simular en Julia la probabilidad de ciclos de Condorcet según el número de votantes y alternativas, y modelar un recurso común con extracción, vigilancia y sanción costosa para identificar qué reglas institucionales evitan el agotamiento.
 
 #### 3.5. Evolución cultural y coevolución gen-cultura {#asignatura-3-5}
 * **Contenidos:** teoría de la herencia dual, transmisión vertical, oblicua y horizontal, deriva cultural y modelos neutrales, sesgos de transmisión por contenido, conformidad y prestigio, acumulación y pérdida cultural dependiente del tamaño poblacional, selección cultural entre grupos con la ecuación de Price, construcción de nicho y coevolución gen-cultura. Retoma la dinámica de réplica y la ecuación de Price de la 2.3 y los agentes de la 3.2 para aplicarlos a la herencia cultural.
@@ -175,30 +191,34 @@ El primer año da por sabido lo que entrega el [bootcamp](bootcamp.qmd): la entr
 ### Cuarto año: síntesis estructural, macrohistoria y validación empírica
 
 #### 4.1. Cliodinámica y sistemas dinámicos históricos {#asignatura-4-1}
-* **Contenidos:** ecuaciones diferenciales no lineales acopladas, ciclos sociopolíticos seculares, sobreproducción de élites, compresiones violentas de la desigualdad y calibración paramétrica con series históricas.
-* **Textos matriz:** Steven H. Strogatz — *Nonlinear Dynamics and Chaos*, para las ecuaciones acopladas; Peter Turchin & Sergey A. Nefedov — *Secular Cycles*, los casos históricos contra los que se calibran; Walter Scheidel — *The Great Leveler*.
-* **Lectura:** Peter Turchin — *Historical Dynamics: Why States Rise and Fall*, del área secundaria de la biblioteca: los modelos de la teoría demográfico-estructural escritos como ecuaciones y contrastados con datos, el paso de Strogatz a los casos.
+* **Contenidos:** ecuaciones diferenciales no lineales acopladas, retratos de fase y bifurcaciones, ciclos sociopolíticos seculares, sobreproducción de élites, compresiones violentas de la desigualdad y calibración paramétrica con series históricas.
+* **Textos matriz:** Steven H. Strogatz — *Nonlinear Dynamics and Chaos*, para las ecuaciones acopladas; Peter Turchin & Sergey A. Nefedov — *Secular Cycles*, los casos históricos contra los que se calibran; Walter Scheidel — *The Great Leveler*, sobre los choques históricos que comprimen la desigualdad.
+* **Lecturas:** Peter Turchin — *Historical Dynamics: Why States Rise and Fall*, del área secundaria de la biblioteca, que escribe los modelos demográfico-estructurales como ecuaciones contrastadas con datos; Joseph A. Tainter — *The Collapse of Complex Societies* y Patricia A. McAnany & Norman Yoffee (eds.) — *Questioning Collapse*, ambos del área secundaria, como explicaciones rivales y crítica empírica de la noción de colapso.
+* **Práctica:** integrar en Julia un sistema demográfico-estructural acoplado, recuperar sus parámetros sobre datos sintéticos con ruido y calibrarlo frente a una serie histórica abierta (Seshat o el Banco de Inglaterra), evaluando su predicción fuera de muestra frente a un modelo nulo.
 
 #### 4.2. Evaluación cuantitativa de políticas públicas {#asignatura-4-2}
-* **Contenidos:** diseño muestral y ponderación, microdatos censales y de registros administrativos, trazas digitales, paneles longitudinales, experimentos de campo y auditoría de intervenciones estatales.
-* **Textos matriz:** Matthew J. Salganik — *Bit by Bit: Social Research in the Digital Age*; Sharon L. Lohr — *Sampling: Design and Analysis*.
-* **Práctica:** replicación empírica de políticas laborales, de vivienda y de transferencias asistenciales.
+* **Contenidos:** diseño muestral y ponderación, postestratificación multinivel (MRP), microdatos censales y de registros administrativos, trazas digitales, paneles longitudinales, experimentos de campo y auditoría de intervenciones estatales.
+* **Textos matriz:** Matthew J. Salganik — *Bit by Bit: Social Research in the Digital Age*, para encuestas en la era digital, trazas y experimentos de campo; Sharon L. Lohr — *Sampling: Design and Analysis*, para diseño muestral, estratificación y corrección de no respuesta.
+* **Lecturas:** Thad Dunning — *Natural Experiments in the Social Sciences*, para la validez de los diseños cuasi-experimentales en políticas públicas; Angus Deaton & Nancy Cartwright — «Understanding and Misunderstanding Randomized Controlled Trials» y Donald T. Campbell — «Assessing the Impact of Planned Social Change», ambos del área secundaria, sobre validez externa y corrupción de indicadores.
+* **Práctica:** replicar en R la evaluación de una política laboral, educativa o de transferencias con microdatos administrativos o encuestas de panel, corrigiendo sesgos de muestra con postestratificación y documentando las pruebas de robustez.
 
 #### 4.3. Computación de alto rendimiento y modelado distribuido {#asignatura-4-3}
-* **Contenidos:** paralelización en clústeres de cómputo, optimización de memoria en simulaciones a gran escala y canalizaciones reproducibles con control de versiones.
+* **Contenidos:** paralelización en clústeres de cómputo, optimización de memoria en simulaciones a gran escala, perfilado y flujos reproducibles con control de versiones.
 * **Texto matriz:** Christopher Rackauckas — *Parallel Computing and Scientific Machine Learning* (caps. 2, 5, 6, 12, 13 y 18: código serie, paralelismo, MPI, GPU y perfilado; el resto es aprendizaje automático científico).
 * **Lectura:** Jennifer Bryan — «Excuse Me, Do You Have a Moment to Talk About Version Control?».
-* **Práctica:** modelado generativo de poblaciones sintéticas completas.
+* **Práctica:** paralelizar en Julia una simulación de agentes o un barrido paramétrico a gran escala (de la 3.2 o la 3.5) con hilos y cómputo distribuido, midiendo escalado, asignaciones de memoria y reproducibilidad exacta con semillas fijadas.
 
 #### 4.4. Texto como dato y procesamiento del lenguaje {#asignatura-4-4}
 * **Contenidos:** tokenización y modelos de lenguaje probabilísticos, *embeddings* y arquitectura *Transformer*, modelos estructurales de temas y el texto como tratamiento, resultado o confusor en un diseño causal.
 * **Textos matriz:** Justin Grimmer, Margaret E. Roberts & Brandon M. Stewart — *Text as Data*, eje del cuaderno en R; Daniel Jurafsky & James H. Martin — *Speech and Language Processing*, de consulta para entender por dentro los modelos probabilísticos, los *embeddings* y la arquitectura *Transformer* sin reimplementarlos en R.
-* **Práctica:** medición validada frente a codificación humana sobre un archivo legislativo o notarial completo.
+* **Lectura:** Gerd Gigerenzer — *How to Stay Smart in a Smart World*, del área secundaria, como contrapeso entre asociación lingüística e intervención causal.
+* **Práctica:** validar en R un clasificador o modelo de temas frente a codificación humana sobre un archivo legislativo o notarial completo, corrigiendo el sesgo de medida antes de estimar efectos causales.
 
 #### 4.5. Transición demográfica y macroeconomía malthusiana {#asignatura-4-5}
-* **Contenidos:** límites malthusianos, trampas de subsistencia, transición demográfica, la Gran Divergencia y modelos unificados de crecimiento.
-* **Textos matriz:** Oded Galor — *Unified Growth Theory*; Gregory Clark — *A Farewell to Alms*.
-* **Lectura:** Vaclav Smil — *Energy and Civilization*, para las restricciones energéticas detrás de la salida del régimen malthusiano.
+* **Contenidos:** límites malthusianos, trampas de subsistencia, transición demográfica, restricciones energéticas, la Gran Divergencia y modelos unificados de crecimiento. Conecta la demografía de la 1.4 y la evolución cultural de la 3.5 con la macrohistoria de la 4.1.
+* **Textos matriz:** Oded Galor — *Unified Growth Theory*, para el modelo formal de transición del estancamiento al crecimiento sostenido; Gregory Clark — *A Farewell to Alms*, para la mecánica malthusiana preindustrial.
+* **Lecturas:** Vaclav Smil — *Energy and Civilization* y E. A. Wrigley — *Energy and the English Industrial Revolution*, para las restricciones energéticas y la salida de la economía orgánica; Joel Mokyr — *A Culture of Growth* y Kenneth Pomeranz — *The Great Divergence*, ambos del área secundaria, como explicaciones institucionales, culturales y comparadas del despegue europeo frente a China.
+* **Práctica:** implementar en Julia un modelo dinámico de trampa malthusiana y transición demográfica con cambio técnico y capital humano, y contrastar sus trayectorias de población y renta per cápita con las series históricas del Maddison Project.
 
 #### Tesis de grado {#tesis-de-grado}
 * **Contenidos:** desarrollo de un modelo analítico original o replicación crítica de un resultado de la literatura empírica.
